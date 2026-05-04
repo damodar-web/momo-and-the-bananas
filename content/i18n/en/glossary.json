@@ -1,0 +1,266 @@
+{
+  "banana": {
+    "word": "banana",
+    "definition": "A long yellow fruit that grows on a tree.",
+    "variations": [
+      "banana",
+      "bananas"
+    ],
+    "emoji": "🍌"
+  },
+  "banana tree": {
+    "word": "banana tree",
+    "definition": "A plant that grows bananas.",
+    "variations": [
+      "banana tree",
+      "banana trees"
+    ],
+    "emoji": "🍌🌳"
+  },
+  "behind": {
+    "word": "behind",
+    "definition": "at the back of something.",
+    "variations": [
+      "behind"
+    ],
+    "emoji": "⬅️🏠"
+  },
+  "beside": {
+    "word": "beside",
+    "definition": "at the side of something; next to.",
+    "variations": [
+      "beside"
+    ],
+    "emoji": "↔️🏠"
+  },
+  "big": {
+    "word": "big",
+    "definition": "large in size.",
+    "variations": [
+      "big",
+      "bigger",
+      "biggest"
+    ],
+    "emoji": "📏⬆️"
+  },
+  "climb": {
+    "word": "climb",
+    "definition": "to go up something using your hands and feet.",
+    "variations": [
+      "climb",
+      "climbs",
+      "climbing",
+      "climbed"
+    ],
+    "emoji": "🧗⬆️"
+  },
+  "climbs": {
+    "word": "climbs",
+    "definition": "goes up using the hands, feet, or body.",
+    "variations": [
+      "climb",
+      "climbs",
+      "climbed",
+      "climbing"
+    ],
+    "emoji": "🧗🌳"
+  },
+  "coop": {
+    "word": "coop",
+    "definition": "a small house where hens or chickens live.",
+    "variations": [
+      "coop",
+      "coops"
+    ],
+    "emoji": "🐔🏡"
+  },
+  "dog": {
+    "word": "dog",
+    "definition": "an animal often kept as a pet or to guard a home.",
+    "variations": [
+      "dog",
+      "dogs"
+    ],
+    "emoji": "🐶"
+  },
+  "front": {
+    "word": "front",
+    "definition": "the part or side that faces forward.",
+    "variations": [
+      "front",
+      "in front of"
+    ],
+    "emoji": "➡️🏠"
+  },
+  "ground": {
+    "word": "ground",
+    "definition": "the land or surface of the earth.",
+    "variations": [
+      "ground"
+    ],
+    "emoji": "🌍🟫"
+  },
+  "hen": {
+    "word": "hen",
+    "definition": "a female chicken.",
+    "variations": [
+      "hen",
+      "hens"
+    ],
+    "emoji": "🐔"
+  },
+  "hens": {
+    "word": "hens",
+    "definition": "female chickens.",
+    "variations": [
+      "hen",
+      "hens"
+    ],
+    "emoji": "🐔"
+  },
+  "house": {
+    "word": "house",
+    "definition": "a building where people live.",
+    "variations": [
+      "house",
+      "houses"
+    ],
+    "emoji": "🏠"
+  },
+  "in front of": {
+    "word": "in front of",
+    "definition": "in the place before or ahead of something.",
+    "variations": [
+      "in front of"
+    ],
+    "emoji": "➡️👀"
+  },
+  "jumps": {
+    "word": "jumps",
+    "definition": "moves quickly off the ground into the air.",
+    "variations": [
+      "jump",
+      "jumps",
+      "jumped",
+      "jumping"
+    ],
+    "emoji": "🤸⬆️"
+  },
+  "look": {
+    "word": "look",
+    "definition": "to use your eyes to see something.",
+    "variations": [
+      "look",
+      "looks",
+      "looking",
+      "looked"
+    ],
+    "emoji": "👀"
+  },
+  "near": {
+    "word": "near",
+    "definition": "close to; not far away.",
+    "variations": [
+      "near",
+      "nearer",
+      "nearest"
+    ],
+    "emoji": "📍↔️"
+  },
+  "night": {
+    "word": "night",
+    "definition": "the time when it is dark outside.",
+    "variations": [
+      "night",
+      "nights"
+    ],
+    "emoji": "🌙⭐"
+  },
+  "reach": {
+    "word": "reach",
+    "definition": "to stretch your arm to get or touch something.",
+    "variations": [
+      "reach",
+      "reaches",
+      "reaching",
+      "reached"
+    ],
+    "emoji": "✋🍌"
+  },
+  "runs": {
+    "word": "runs",
+    "definition": "moves fast using the legs.",
+    "variations": [
+      "run",
+      "runs",
+      "ran",
+      "running"
+    ],
+    "emoji": "🏃"
+  },
+  "sisters": {
+    "word": "sisters",
+    "definition": "girls or women who have the same parents as someone.",
+    "variations": [
+      "sister",
+      "sisters"
+    ],
+    "emoji": "👭"
+  },
+  "sleep": {
+    "word": "sleep",
+    "definition": "to rest with the eyes closed and the body quiet.",
+    "variations": [
+      "sleep",
+      "sleeps",
+      "sleeping",
+      "slept"
+    ],
+    "emoji": "😴🛏️"
+  },
+  "snake": {
+    "word": "snake",
+    "definition": "A long animal with no legs that slithers on the ground.",
+    "variations": [
+      "snake",
+      "snakes"
+    ],
+    "emoji": "🐍"
+  },
+  "tree": {
+    "word": "tree",
+    "definition": "A tall plant with a trunk, branches, and leaves.",
+    "variations": [
+      "tree",
+      "trees"
+    ],
+    "emoji": "🌳"
+  },
+  "under": {
+    "word": "under",
+    "definition": "below something.",
+    "variations": [
+      "under"
+    ],
+    "emoji": "⬇️🌳"
+  },
+  "walk": {
+    "word": "walk",
+    "definition": "to move on your feet step by step.",
+    "variations": [
+      "walk",
+      "walks",
+      "walking",
+      "walked"
+    ],
+    "emoji": "🚶"
+  },
+  "yellow": {
+    "word": "yellow",
+    "definition": "having the color yellow.",
+    "variations": [
+      "yellow"
+    ],
+    "emoji": "🟡🌼"
+  }
+}
